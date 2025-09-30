@@ -2,4 +2,6 @@
 
 Lines
 of text
-below the heading
+[removed text]
+
+# A New Heading
